@@ -1,0 +1,162 @@
+[
+  {
+    "title": "完成用户登录模块",
+    "description": "实现用户名密码登录，第三方登录接入（微信/钉钉），记住登录状态功能",
+    "assignee": "张三",
+    "dueDate": "2026-05-10",
+    "priority": "high",
+    "status": "in_progress"
+  },
+  {
+    "title": "设计数据库用户表结构",
+    "description": "完成用户表、权限表、角色表设计，包含索引优化",
+    "assignee": "李四",
+    "dueDate": "2026-05-05",
+    "priority": "urgent",
+    "status": "blocked"
+  },
+  {
+    "title": "编写REST API接口文档",
+    "description": "整理所有用户管理、权限管理REST API接口文档，使用Swagger输出",
+    "assignee": "王五",
+    "dueDate": "2026-05-08",
+    "priority": "medium",
+    "status": "not_started"
+  },
+  {
+    "title": "首页UI开发",
+    "description": "完成首页、个人中心、设置页面开发，响应式布局适配",
+    "assignee": "张三",
+    "dueDate": "2026-05-12",
+    "priority": "high",
+    "status": "in_progress"
+  },
+  {
+    "title": "系统性能优化",
+    "description": "优化页面加载速度，首屏加载控制在2秒内",
+    "assignee": "赵六",
+    "dueDate": "2026-05-15",
+    "priority": "medium",
+    "status": "not_started"
+  },
+  {
+    "title": "单元测试覆盖",
+    "description": "为核心功能编写测试用例，覆盖率需达到80%以上",
+    "assignee": "钱七",
+    "dueDate": "2026-05-06",
+    "priority": "high",
+    "status": "needs_review"
+  },
+  {
+    "title": "生产环境部署",
+    "description": "完成生产环境Docker容器化部署，配置Nginx反向代理和SSL证书",
+    "assignee": "李四",
+    "dueDate": "2026-05-20",
+    "priority": "urgent",
+    "status": "not_started"
+  },
+  {
+    "title": "数据迁移脚本",
+    "description": "编写数据迁移脚本，支持增量迁移和回滚机制",
+    "assignee": "孙八",
+    "dueDate": "2026-05-18",
+    "priority": "high",
+    "status": "not_started"
+  },
+  {
+    "title": "移动端适配",
+    "description": "完成iOS和Android移动端适配，兼容主流机型",
+    "assignee": "周九",
+    "dueDate": "2026-05-25",
+    "priority": "medium",
+    "status": "not_started"
+  },
+  {
+    "title": "日志监控系统集成",
+    "description": "集成Sentry日志监控，配置告警规则和通知",
+    "assignee": "吴十",
+    "dueDate": "2026-05-14",
+    "priority": "medium",
+    "status": "in_progress"
+  },
+  {
+    "title": "缓存策略实现",
+    "description": "实现Redis缓存策略，优化数据库查询性能",
+    "assignee": "郑十一",
+    "dueDate": "2026-05-16",
+    "priority": "high",
+    "status": "not_started"
+  },
+  {
+    "title": "权限控制模块",
+    "description": "实现基于RBAC的权限控制，支持页面级和按钮级权限",
+    "assignee": "张三",
+    "dueDate": "2026-05-11",
+    "priority": "urgent",
+    "status": "in_progress"
+  },
+  {
+    "title": "API版本管理",
+    "description": "设计并实现API版本管理策略，保持向后兼容",
+    "assignee": "王五",
+    "dueDate": "2026-05-22",
+    "priority": "low",
+    "status": "not_started"
+  },
+  {
+    "title": "错误处理标准化",
+    "description": "统一全局错误处理和异常捕获机制",
+    "assignee": "李四",
+    "dueDate": "2026-05-09",
+    "priority": "medium",
+    "status": "completed"
+  },
+  {
+    "title": "文件上传功能",
+    "description": "实现大文件分片上传，支持断点续传",
+    "assignee": "赵六",
+    "dueDate": "2026-05-19",
+    "priority": "high",
+    "status": "not_started"
+  },
+  {
+    "title": "消息通知系统",
+    "description": "实现站内信和邮件通知功能，支持模板配置",
+    "assignee": "钱七",
+    "dueDate": "2026-05-21",
+    "priority": "medium",
+    "status": "not_started"
+  },
+  {
+    "title": "前端安全性加固",
+    "description": "XSS/CSRF防护机制实现，输入内容安全过滤",
+    "assignee": "孙八",
+    "dueDate": "2026-05-07",
+    "priority": "urgent",
+    "status": "blocked"
+  },
+  {
+    "title": "数据库索引优化",
+    "description": "分析慢查询日志，优化关键字段索引",
+    "assignee": "周九",
+    "dueDate": "2026-05-13",
+    "priority": "high",
+    "status": "in_progress"
+  },
+  {
+    "title": "集成测试环境搭建",
+    "description": "搭建CI/CD自动化集成测试环境",
+    "assignee": "吴十",
+    "dueDate": "2026-05-17",
+    "priority": "medium",
+    "status": "not_started"
+  },
+  {
+    "title": "用户反馈收集",
+    "description": "集成用户反馈收集功能，支持截图和日志上传",
+    "assignee": "郑十一",
+    "dueDate": "2026-05-23",
+    "priority": "low",
+    "status": "not_started"
+  }
+]

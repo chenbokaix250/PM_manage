@@ -1,0 +1,402 @@
+[
+  {
+    "title": "用户认证模块重构",
+    "description": "基于OAuth2.0实现统一登录体系，支持微信、钉钉、企业微信第三方登录，会话管理和Token刷新机制",
+    "assignee": "张明远",
+    "dueDate": "2026-05-08",
+    "priority": "urgent",
+    "status": "in_progress",
+    "projectId": "p1",
+    "teamId": "t1"
+  },
+  {
+    "title": "权限管理API开发",
+    "description": "实现RBAC权限模型，角色权限分配，菜单和按钮级权限控制，权限继承和冲突检测",
+    "assignee": "张明远",
+    "dueDate": "2026-05-10",
+    "priority": "high",
+    "status": "in_progress",
+    "projectId": "p1",
+    "teamId": "t2"
+  },
+  {
+    "title": "用户中心前端页面",
+    "description": "个人资料编辑、头像上传、密码修改、安全设置页面，响应式布局适配移动端",
+    "assignee": "李思琪",
+    "dueDate": "2026-05-12",
+    "priority": "high",
+    "status": "in_progress",
+    "projectId": "p1",
+    "teamId": "t1"
+  },
+  {
+    "title": "数据库用户表设计",
+    "description": "用户表、角色表、权限表、用户角色关联表设计，索引优化，分表策略",
+    "assignee": "王建国",
+    "dueDate": "2026-05-06",
+    "priority": "urgent",
+    "status": "blocked",
+    "projectId": "p1",
+    "teamId": "t2"
+  },
+  {
+    "title": "登录注册流程优化",
+    "description": "优化登录注册UI和用户体验，增加短信验证码登录，记住登录状态功能",
+    "assignee": "李思琪",
+    "dueDate": "2026-05-15",
+    "priority": "medium",
+    "status": "not_started",
+    "projectId": "p1",
+    "teamId": "t1"
+  },
+  {
+    "title": "第三方登录集成",
+    "description": "微信、钉钉、企业微信OAuth登录接口对接，Token存储和刷新机制",
+    "assignee": "赵文博",
+    "dueDate": "2026-05-18",
+    "priority": "high",
+    "status": "not_started",
+    "projectId": "p1",
+    "teamId": "t2"
+  },
+  {
+    "title": "订单列表页开发",
+    "description": "订单列表展示、筛选、搜索、分页功能，支持按状态、时间、金额筛选",
+    "assignee": "陈晓燕",
+    "dueDate": "2026-05-09",
+    "priority": "high",
+    "status": "completed",
+    "projectId": "p2",
+    "teamId": "t1"
+  },
+  {
+    "title": "订单详情页开发",
+    "description": "订单详情展示、物流信息、发票下载、操作按钮（退款/取消）",
+    "assignee": "李思琪",
+    "dueDate": "2026-05-11",
+    "priority": "medium",
+    "status": "in_progress",
+    "projectId": "p2",
+    "teamId": "t1"
+  },
+  {
+    "title": "支付接口对接",
+    "description": "微信支付、支付宝、银联支付三通道集成，支付回调处理，订单状态同步",
+    "assignee": "王建国",
+    "dueDate": "2026-05-14",
+    "priority": "urgent",
+    "status": "in_progress",
+    "projectId": "p2",
+    "teamId": "t2"
+  },
+  {
+    "title": "订单状态流转设计",
+    "description": "订单状态机设计，状态变更规则，状态流转记录和通知机制",
+    "assignee": "周海涛",
+    "dueDate": "2026-05-07",
+    "priority": "high",
+    "status": "blocked",
+    "projectId": "p2",
+    "teamId": "t2"
+  },
+  {
+    "title": "物流跟踪API开发",
+    "description": "对接顺丰、中通、圆通、EMS物流API，实时物流状态查询和推送",
+    "assignee": "吴晓东",
+    "dueDate": "2026-05-16",
+    "priority": "medium",
+    "status": "not_started",
+    "projectId": "p2",
+    "teamId": "t2"
+  },
+  {
+    "title": "订单数据统计报表",
+    "description": "订单销售额、转化率、退款率等核心指标报表，支持日周月维度",
+    "assignee": "郑美玲",
+    "dueDate": "2026-05-20",
+    "priority": "low",
+    "status": "not_started",
+    "projectId": "p2",
+    "teamId": "t1"
+  },
+  {
+    "title": "数据采集端开发",
+    "description": "埋点SDK开发，Web/H5/App多端数据采集，支持自定义事件和用户行为追踪",
+    "assignee": "孙浩然",
+    "dueDate": "2026-05-10",
+    "priority": "high",
+    "status": "in_progress",
+    "projectId": "p3",
+    "teamId": "t2"
+  },
+  {
+    "title": "数据清洗规则配置",
+    "description": "数据清洗ETL流程配置，支持JSON/XML/CSV多格式，支持数据去重和异常值处理",
+    "assignee": "周海涛",
+    "dueDate": "2026-05-12",
+    "priority": "medium",
+    "status": "needs_review",
+    "projectId": "p3",
+    "teamId": "t2"
+  },
+  {
+    "title": "实时数据大屏",
+    "description": "使用ECharts开发数据统计大屏，支持实时数据推送，动画效果和交互",
+    "assignee": "李思琪",
+    "dueDate": "2026-05-15",
+    "priority": "high",
+    "status": "in_progress",
+    "projectId": "p3",
+    "teamId": "t1"
+  },
+  {
+    "title": "数据仓库建模",
+    "description": "数仓主题域划分，事实表和维度表设计，缓慢变化维处理",
+    "assignee": "王建国",
+    "dueDate": "2026-05-18",
+    "priority": "high",
+    "status": "not_started",
+    "projectId": "p3",
+    "teamId": "t2"
+  },
+  {
+    "title": "数据可视化组件封装",
+    "description": "封装折线图、柱状图、饼图、漏斗图等通用图表组件，支持主题配置",
+    "assignee": "李思琪",
+    "dueDate": "2026-05-14",
+    "priority": "medium",
+    "status": "in_progress",
+    "projectId": "p3",
+    "teamId": "t1"
+  },
+  {
+    "title": "数据分析SQL平台",
+    "description": "SQL查询编辑器，查询历史记录，数据结果导出，支持查询模板",
+    "assignee": "吴晓东",
+    "dueDate": "2026-05-22",
+    "priority": "medium",
+    "status": "not_started",
+    "projectId": "p3",
+    "teamId": "t2"
+  },
+  {
+    "title": "服务器监控Agent",
+    "description": "服务器性能指标采集，CPU/内存/磁盘/网络监控，支持自定义指标",
+    "assignee": "冯小刚",
+    "dueDate": "2026-05-08",
+    "priority": "urgent",
+    "status": "in_progress",
+    "projectId": "p4",
+    "teamId": "t3"
+  },
+  {
+    "title": "日志采集系统",
+    "description": "日志采集Agent开发，支持多目录监控，日志解析和结构化，支持批量发送",
+    "assignee": "冯小刚",
+    "dueDate": "2026-05-11",
+    "priority": "high",
+    "status": "in_progress",
+    "projectId": "p4",
+    "teamId": "t3"
+  },
+  {
+    "title": "告警规则配置平台",
+    "description": "告警规则配置UI，支持多条件组合，阈值告警和趋势告警，告警级别管理",
+    "assignee": "陈志强",
+    "dueDate": "2026-05-13",
+    "priority": "high",
+    "status": "not_started",
+    "projectId": "p4",
+    "teamId": "t3"
+  },
+  {
+    "title": "Kubernetes集群部署",
+    "description": "K8s集群搭建，Ingress配置，Service网格部署，自动扩缩容策略",
+    "assignee": "陈志强",
+    "dueDate": "2026-05-16",
+    "priority": "urgent",
+    "status": "blocked",
+    "projectId": "p4",
+    "teamId": "t3"
+  },
+  {
+    "title": "监控大屏开发",
+    "description": "运维监控大屏展示，服务器状态、服务健康度、告警统计可视化",
+    "assignee": "李思琪",
+    "dueDate": "2026-05-17",
+    "priority": "medium",
+    "status": "not_started",
+    "projectId": "p4",
+    "teamId": "t1"
+  },
+  {
+    "title": "Docker镜像自动化构建",
+    "description": "Jenkins流水线集成，代码提交自动构建镜像，镜像版本管理和回滚",
+    "assignee": "冯小刚",
+    "dueDate": "2026-05-19",
+    "priority": "high",
+    "status": "not_started",
+    "projectId": "p4",
+    "teamId": "t3"
+  },
+  {
+    "title": "iOS首页模块开发",
+    "description": "iOS App首页开发，轮播图、分类导航、推荐商品列表，Swift开发",
+    "assignee": "周海涛",
+    "dueDate": "2026-05-09",
+    "priority": "high",
+    "status": "completed",
+    "projectId": "p5",
+    "teamId": "t4"
+  },
+  {
+    "title": "Android商品详情页",
+    "description": "Android商品详情页面，图片浏览、规格选择、加入购物车，Kotlin开发",
+    "assignee": "杨丽华",
+    "dueDate": "2026-05-11",
+    "priority": "high",
+    "status": "in_progress",
+    "projectId": "p5",
+    "teamId": "t4"
+  },
+  {
+    "title": "App登录注册模块",
+    "description": "iOS/Android双平台登录注册，支持手机号、第三方登录，手势密码",
+    "assignee": "杨丽华",
+    "dueDate": "2026-05-13",
+    "priority": "urgent",
+    "status": "in_progress",
+    "projectId": "p5",
+    "teamId": "t4"
+  },
+  {
+    "title": "App性能优化",
+    "description": "启动速度优化，页面秒开，卡顿监控和优化，内存泄漏排查",
+    "assignee": "周海涛",
+    "dueDate": "2026-05-15",
+    "priority": "medium",
+    "status": "needs_review",
+    "projectId": "p5",
+    "teamId": "t4"
+  },
+  {
+    "title": "App推送通知系统",
+    "description": "极光推送集成，消息推送、透传消息、推送统计，通知渠道配置",
+    "assignee": "杨丽华",
+    "dueDate": "2026-05-18",
+    "priority": "medium",
+    "status": "not_started",
+    "projectId": "p5",
+    "teamId": "t4"
+  },
+  {
+    "title": "AppStore上架准备",
+    "description": "AppStore开发者账号配置，证书申请，应用截图和描述准备，审核问题处理",
+    "assignee": "杨丽华",
+    "dueDate": "2026-05-25",
+    "priority": "urgent",
+    "status": "not_started",
+    "projectId": "p5",
+    "teamId": "t4"
+  },
+  {
+    "title": "搜索功能优化",
+    "description": "ES搜索引擎优化，搜索建议、纠错、高亮、分词优化，支持拼音搜索",
+    "assignee": "赵文博",
+    "dueDate": "2026-05-10",
+    "priority": "high",
+    "status": "in_progress",
+    "projectId": "p6",
+    "teamId": "t2"
+  },
+  {
+    "title": "搜索前端开发",
+    "description": "搜索框组件开发，历史记录、热门搜索、搜索结果展示，SEO优化",
+    "assignee": "李思琪",
+    "dueDate": "2026-05-12",
+    "priority": "medium",
+    "status": "completed",
+    "projectId": "p6",
+    "teamId": "t1"
+  },
+  {
+    "title": "智能推荐算法",
+    "description": "协同过滤推荐算法实现，用户行为分析，商品相似度计算，推荐结果排序",
+    "assignee": "孙浩然",
+    "dueDate": "2026-05-16",
+    "priority": "high",
+    "status": "in_progress",
+    "projectId": "p6",
+    "teamId": "t2"
+  },
+  {
+    "title": "搜索稳定性保障",
+    "description": "搜索服务熔断降级，缓存策略，压力测试，集群容灾方案",
+    "assignee": "吴晓东",
+    "dueDate": "2026-05-19",
+    "priority": "high",
+    "status": "not_started",
+    "projectId": "p6",
+    "teamId": "t2"
+  },
+  {
+    "title": "搜索数据分析",
+    "description": "搜索关键词统计，搜索转化漏斗分析，热门商品分析，用户画像",
+    "assignee": "郑美玲",
+    "dueDate": "2026-05-21",
+    "priority": "low",
+    "status": "not_started",
+    "projectId": "p6",
+    "teamId": "t1"
+  },
+  {
+    "title": "搜索前端性能优化",
+    "description": "搜索接口合并，本地缓存，骨架屏，懒加载，首屏优化",
+    "assignee": "李思琪",
+    "dueDate": "2026-05-14",
+    "priority": "medium",
+    "status": "needs_review",
+    "projectId": "p6",
+    "teamId": "t1"
+  },
+  {
+    "title": "单元测试覆盖率提升",
+    "description": "核心业务单元测试编写，覆盖率从60%提升至85%，测试用例文档",
+    "assignee": "张明远",
+    "dueDate": "2026-05-20",
+    "priority": "medium",
+    "status": "not_started",
+    "projectId": "p1",
+    "teamId": "t2"
+  },
+  {
+    "title": "Redis缓存优化",
+    "description": "热点数据缓存策略，缓存穿透和雪崩处理，分布式锁实现",
+    "assignee": "王建国",
+    "dueDate": "2026-05-17",
+    "priority": "high",
+    "status": "not_started",
+    "projectId": "p2",
+    "teamId": "t2"
+  },
+  {
+    "title": "数据库读写分离",
+    "description": "MySQL主从配置，动态数据源切换，事务一致性保障",
+    "assignee": "周海涛",
+    "dueDate": "2026-05-22",
+    "priority": "high",
+    "status": "not_started",
+    "projectId": "p3",
+    "teamId": "t2"
+  },
+  {
+    "title": "自动化测试平台搭建",
+    "description": "Selenium/Appium自动化测试框架，用例管理，执行报告，CI集成",
+    "assignee": "陈志强",
+    "dueDate": "2026-05-23",
+    "priority": "medium",
+    "status": "not_started",
+    "projectId": "p4",
+    "teamId": "t3"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "title": "完成登录模块开发",
+    "description": "实现用户名密码登录，第三方登录接入",
+    "assignee": "张三",
+    "dueDate": "2026-05-10",
+    "priority": "high",
+    "status": "in_progress"
+  },
+  {
+    "title": "设计数据库架构",
+    "description": "完成用户表、权限表设计",
+    "assignee": "李四",
+    "dueDate": "2026-05-05",
+    "priority": "urgent",
+    "status": "blocked"
+  },
+  {
+    "title": "编写API文档",
+    "description": "整理所有REST API接口文档",
+    "assignee": "王五",
+    "dueDate": "2026-05-08",
+    "priority": "medium",
+    "status": "not_started"
+  },
+  {
+    "title": "前端页面开发",
+    "description": "完成首页、个人中心等页面",
+    "assignee": "张三",
+    "dueDate": "2026-05-12",
+    "priority": "high",
+    "status": "in_progress"
+  },
+  {
+    "title": "性能优化",
+    "description": "优化页面加载速度",
+    "assignee": "赵六",
+    "dueDate": "2026-05-15",
+    "priority": "medium",
+    "status": "not_started"
+  },
+  {
+    "title": "测试用例编写",
+    "description": "为核心功能编写测试用例",
+    "assignee": "钱七",
+    "dueDate": "2026-05-06",
+    "priority": "high",
+    "status": "needs_review"
+  },
+  {
+    "title": "部署上线",
+    "description": "生产环境部署和监控",
+    "assignee": "李四",
+    "dueDate": "2026-05-20",
+    "priority": "urgent",
+    "status": "not_started"
+  }
+]
